@@ -39,13 +39,24 @@ Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal.
 
 <h3 align="center">O código que aparece nos vídeos</h3>
 
-| Repositório | O que é |
-|---|---|
-| [kcuulab](https://github.com/KCUuLAB/kcuulab) | Os links e o material de cada vídeo, numa tabela que se atualiza sozinha. |
-| [KCU Estúdio](https://github.com/KCUServices/kcu-estudio) | O estúdio de vídeo com IA que corre no teu PC, e que construímos no canal. |
-| [kcu-stack](https://github.com/KCUServices/kcu-stack) | O setup completo: máquinas, Proxmox, IA local e as apps do dia a dia. |
-| [kcu-window](https://github.com/KCUServices/kcu-window) | Abre uma app do PC Windows no browser, sem ambiente de trabalho remoto. |
-| [Todas as ferramentas](https://github.com/KCUServices) | O resto está na KCU Services, de graça para uso pessoal. |
+Grátis para uso pessoal, com o código à vista (licença [PolyForm Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0)).
+
+| Ferramenta | O que faz | Feita com |
+|---|---|---|
+| [kcu-window](https://github.com/KCUuLAB/kcu-window) | Abre uma app do teu PC Windows no browser (telemóvel ou outro PC), sem ambiente de trabalho remoto. | Rust |
+| [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | O nosso setup completo: máquinas, Proxmox, IA local e as apps do dia a dia, com diagramas. | Proxmox, Docker |
+| [kcu-automaticos](https://github.com/KCUuLAB/kcu-automaticos) | Scripts que mantêm os PCs Windows a tratar de si: limpar RAM, desligar à noite, manutenção, vigia de serviços. | PowerShell, Python |
+| [kcu-ia-local](https://github.com/KCUuLAB/kcu-ia-local) | IA a correr em casa: transcrição compatível com a OpenAI, Qwen em português no Ollama e imagem para vídeo no ComfyUI. | Python |
+| [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automações com aprovação no Discord: a IA prepara correções, webhooks por Cloudflare Worker e workflows n8n. | Python, n8n |
+| [kcuulab](https://github.com/KCUuLAB/kcuulab) | Os links e o material de cada vídeo, numa tabela que se atualiza sozinha. | |
+
+<p align="center">
+  <a href="https://github.com/KCUuLAB/.github/discussions/categories/ideas">💡 Ideias</a> ·
+  <a href="https://github.com/KCUuLAB/.github/discussions/categories/q-a">❓ Perguntas</a> ·
+  <a href="https://github.com/KCUuLAB/.github/discussions/categories/show-and-tell">🖥️ Mostra o teu setup</a>
+</p>
+
+<p align="center"><sub>O <a href="https://github.com/KCUServices/kcu-estudio">KCU Estúdio</a>, que construímos no canal, está à venda na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
 
 ---
 
