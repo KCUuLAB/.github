@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Tenho uma pergunta sobre uma ferramenta
+    url: https://github.com/KCUuLAB/.github/discussions/categories/q-a
+    about: Perguntas vão para as Discussions, onde toda a gente aprende com a resposta.
+  - name: Tenho uma ideia
+    url: https://github.com/KCUuLAB/.github/discussions/categories/ideas
+    about: Ideias e melhorias para as ferramentas, também nas Discussions.
   - name: Todos os links dos vídeos
     url: https://lab.gguerreiro232.com/go/
     about: Antes de perguntar, vê se o link está aqui.
