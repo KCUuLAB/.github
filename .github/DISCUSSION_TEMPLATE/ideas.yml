@@ -10,6 +10,7 @@ body:
     attributes:
       label: Para que ferramenta?
       options:
+        - KCU Estúdio
         - kcu-window
         - kcu-stack (o nosso setup)
         - kcu-automaticos
