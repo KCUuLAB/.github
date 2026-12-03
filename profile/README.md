@@ -14,7 +14,22 @@ Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal. E o códig
 
 ---
 
-<h3 align="center">⭐ Em destaque</h3>
+<h3 align="center">🎬 KCU Estúdio</h3>
+
+<p align="center">
+O estúdio de vídeo com IA que corre no teu PC e que construímos nos vídeos: da ideia ao vídeo pronto,<br/>
+com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
+</p>
+
+<p align="center">
+  <a href="https://github.com/KCUuLAB/kcu-studio"><img alt="O Editor do KCU Estúdio, com a linha do tempo e um título de vidro" src="https://raw.githubusercontent.com/KCUuLAB/kcu-studio/main/img/editor.webp" width="820"></a>
+</p>
+
+<p align="center"><a href="https://whop.com/kcu-estudio-8e1c/"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCUuLAB/kcu-studio">Ver a montra →</a></p>
+
+---
+
+<h3 align="center">⭐ Ferramentas em destaque</h3>
 
 <table>
   <tr>
@@ -68,7 +83,7 @@ Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal. E o códig
   <img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40">
 </p>
 
-<p align="center"><sub>O <a href="https://github.com/KCUServices/kcu-estudio">KCU Estúdio</a>, que construímos no canal, está à venda na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+<p align="center"><sub>Produtos de segurança e organização para casa (Pi-hole anti-apostas, Playbook de Proteção e outros) estão na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
 
 ---
 
