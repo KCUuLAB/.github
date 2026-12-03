@@ -25,7 +25,7 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
   <a href="https://github.com/KCUuLAB/kcu-studio"><img alt="O Editor do KCU Estúdio, com a linha do tempo e um título de vidro" src="https://raw.githubusercontent.com/KCUuLAB/kcu-studio/main/img/editor.webp" width="820"></a>
 </p>
 
-<p align="center"><a href="https://whop.com/kcu-estudio-8e1c/"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCUuLAB/kcu-studio">Ver a montra →</a></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCUuLAB/kcu-studio">Montra no GitHub</a></p>
 
 ---
 
