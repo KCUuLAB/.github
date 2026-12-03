@@ -2,17 +2,57 @@
 
 <p align="center">
 Homelab, IA local e programar com IA, em português.<br/>
-Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal.
+Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal. E o código fica aqui, grátis.
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@KCUuLab">YouTube</a> ·
+  <a href="https://www.youtube.com/@KCUuLab"><b>▶️ YouTube</b></a> ·
   <a href="https://www.instagram.com/kcuu.lab">Instagram</a> ·
   <a href="https://www.tiktok.com/@kcuulab">TikTok</a> ·
   <a href="https://lab.gguerreiro232.com/">Site e links dos vídeos</a>
 </p>
 
 ---
+
+<h3 align="center">⭐ Em destaque</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🪟 <a href="https://github.com/KCUuLAB/kcu-window">kcu-window</a></h4>
+      Abre uma app do teu PC Windows no browser, no telemóvel ou noutro PC, sem ambiente de trabalho remoto. Também dá o ecrã inteiro, com som.<br/><br/>
+      <sub>Rust · <a href="https://github.com/KCUuLAB/kcu-window/releases/latest">descarregar o .exe</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏠 <a href="https://github.com/KCUuLAB/kcu-stack">kcu-stack</a></h4>
+      O nosso setup completo: máquinas, Proxmox, IA local, n8n e as apps do dia a dia, com diagramas e as definições que funcionam.<br/><br/>
+      <sub>Proxmox · Docker · n8n</sub>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">🧰 Todas as ferramentas</h3>
+
+<p align="center">Grátis para uso pessoal, com o código à vista (licença <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial</a>).</p>
+
+| Ferramenta | O que faz | Feita com |
+|---|---|---|
+| [kcu-window](https://github.com/KCUuLAB/kcu-window) | Abre uma app do teu PC Windows no browser (telemóvel ou outro PC), sem ambiente de trabalho remoto. | Rust |
+| [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | O nosso setup completo: máquinas, Proxmox, IA local e as apps do dia a dia, com diagramas. | Proxmox, Docker |
+| [kcu-automaticos](https://github.com/KCUuLAB/kcu-automaticos) | Scripts que mantêm os PCs Windows a tratar de si: limpar RAM, desligar à noite, manutenção, vigia de serviços. | PowerShell, Python |
+| [kcu-ia-local](https://github.com/KCUuLAB/kcu-ia-local) | IA a correr em casa: transcrição compatível com a OpenAI, Qwen em português no Ollama e imagem para vídeo no ComfyUI. | Python |
+| [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automações com aprovação no Discord: a IA prepara correções, webhooks por Cloudflare Worker e workflows n8n. | Python, n8n |
+
+<h3 align="center">💬 Comunidade</h3>
+
+<p align="center">
+  <a href="https://github.com/orgs/KCUuLAB/discussions/categories/announcements">📣 Anúncios</a> ·
+  <a href="https://github.com/orgs/KCUuLAB/discussions/categories/ideas">💡 Ideias</a> ·
+  <a href="https://github.com/orgs/KCUuLAB/discussions/categories/q-a">❓ Perguntas</a> ·
+  <a href="https://github.com/orgs/KCUuLAB/discussions/categories/show-and-tell">🖥️ Mostra o teu setup</a>
+</p>
+
+<p align="center"><sub>As ideias que entram ficam no CHANGELOG da ferramenta com o teu nome. Algo não funciona? Abre uma <i>issue</i> no repositório da ferramenta.</sub></p>
 
 <h3 align="center">Do que falamos</h3>
 <p align="center">
@@ -24,11 +64,15 @@ Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal.
   <img alt="Claude Code" title="Claude Code" src="https://cdn.simpleicons.org/claude/d97757" height="40">&nbsp;
   <img alt="n8n" title="n8n" src="https://cdn.simpleicons.org/n8n/ea4b71" height="40">&nbsp;
   <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40">&nbsp;
-  <img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40">&nbsp;
-  <img alt="GitHub" title="GitHub" src="https://cdn.simpleicons.org/github/8b949e" height="40">
+  <img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/dea584" height="40">&nbsp;
+  <img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40">
 </p>
 
-<h3 align="center">Séries do canal</h3>
+<p align="center"><sub>O <a href="https://github.com/KCUServices/kcu-estudio">KCU Estúdio</a>, que construímos no canal, está à venda na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+
+---
+
+<h3 align="center">📺 Séries do canal</h3>
 
 | Série | O que encontras |
 |---|---|
@@ -37,26 +81,7 @@ Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal.
 | [REPOSITÓRIOS GITHUB](https://www.youtube.com/playlist?list=PLfsd2JMz5hQs) | Projetos de código aberto que vale a pena conhecer. |
 | [SYSTEM FAILURE](https://www.youtube.com/playlist?list=PLbWGGjV1WeG4) | O que correu mal e o que aprendi. |
 
-<h3 align="center">O código que aparece nos vídeos</h3>
-
-Grátis para uso pessoal, com o código à vista (licença [PolyForm Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0)).
-
-| Ferramenta | O que faz | Feita com |
-|---|---|---|
-| [kcu-window](https://github.com/KCUuLAB/kcu-window) | Abre uma app do teu PC Windows no browser (telemóvel ou outro PC), sem ambiente de trabalho remoto. | Rust |
-| [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | O nosso setup completo: máquinas, Proxmox, IA local e as apps do dia a dia, com diagramas. | Proxmox, Docker |
-| [kcu-automaticos](https://github.com/KCUuLAB/kcu-automaticos) | Scripts que mantêm os PCs Windows a tratar de si: limpar RAM, desligar à noite, manutenção, vigia de serviços. | PowerShell, Python |
-| [kcu-ia-local](https://github.com/KCUuLAB/kcu-ia-local) | IA a correr em casa: transcrição compatível com a OpenAI, Qwen em português no Ollama e imagem para vídeo no ComfyUI. | Python |
-| [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automações com aprovação no Discord: a IA prepara correções, webhooks por Cloudflare Worker e workflows n8n. | Python, n8n |
-| [kcuulab](https://github.com/KCUuLAB/kcuulab) | Os links e o material de cada vídeo, numa tabela que se atualiza sozinha. | |
-
-<p align="center">
-  <a href="https://github.com/KCUuLAB/.github/discussions/categories/ideas">💡 Ideias</a> ·
-  <a href="https://github.com/KCUuLAB/.github/discussions/categories/q-a">❓ Perguntas</a> ·
-  <a href="https://github.com/KCUuLAB/.github/discussions/categories/show-and-tell">🖥️ Mostra o teu setup</a>
-</p>
-
-<p align="center"><sub>O <a href="https://github.com/KCUServices/kcu-estudio">KCU Estúdio</a>, que construímos no canal, está à venda na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+<p align="center"><sub>Os links e o material de cada vídeo estão no <a href="https://github.com/KCUuLAB/kcuulab">kcuulab</a>.</sub></p>
 
 ---
 
