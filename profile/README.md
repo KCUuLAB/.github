@@ -1,16 +1,16 @@
-<h2 align="center">KCU Lab 🧪</h2>
+<div align="center"><a name="readme-top"></a>
 
-<p align="center">
-Homelab, IA local e programar com IA, em português.<br/>
-Vídeos sem cortes: vês tudo a ser feito, incluindo o que corre mal. E o código fica aqui, grátis.
-</p>
+<img src="banner.png" alt="KCU Lab" width="100%">
 
-<p align="center">
-  <a href="https://www.youtube.com/@KCUuLab"><b>▶️ YouTube</b></a> ·
-  <a href="https://www.instagram.com/kcuu.lab">Instagram</a> ·
-  <a href="https://www.tiktok.com/@kcuulab">TikTok</a> ·
-  <a href="https://lab.gguerreiro232.com/">Site e links dos vídeos</a>
-</p>
+# KCU Lab
+
+**Homelab, IA local e programar com IA, em português.**
+
+[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
+
+[![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
+
+</div>
 
 ---
 
@@ -105,3 +105,15 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
 <a href="https://services.gguerreiro232.com/termos.html">Termos da loja</a> ·
 Contacto: kcuulab@proton.me
 </sub></p>
+
+[voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
+[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord-link]: https://discord.gg/PB48nVT9Ze
+[instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
+[instagram-link]: https://www.instagram.com/kcuu.lab/
+[youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
+[youtube-link]: https://www.youtube.com/@KCUuLab
+[loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
+[loja-link]: https://whop.com/kcu-services/
+[licenca]: https://img.shields.io/badge/licença-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
+[commit]: https://img.shields.io/github/last-commit/KCUuLAB/.github?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
