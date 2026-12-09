@@ -67,6 +67,8 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
   <a href="https://github.com/orgs/KCUuLAB/discussions/categories/show-and-tell">🖥️ Mostra o teu setup</a>
 </p>
 
+<p align="center"><b>🧩 Novo: <a href="https://github.com/KCUuLAB/kcu-estudio-comunidade">cria estilos de vídeo para o KCU Estúdio</a></b>, com o teu nome nos créditos (piloto até 20 de janeiro).</p>
+
 <p align="center"><sub>As ideias que entram ficam no CHANGELOG da ferramenta com o teu nome. Algo não funciona? Abre uma <i>issue</i> no repositório da ferramenta.</sub></p>
 
 <h3 align="center">Do que falamos</h3>
