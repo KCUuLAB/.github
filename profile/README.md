@@ -52,11 +52,13 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
 
 | Ferramenta | O que faz | Feita com |
 |---|---|---|
-| [kcu-window](https://github.com/KCUuLAB/kcu-window) | Abre uma app do teu PC Windows no browser (telemóvel ou outro PC), sem ambiente de trabalho remoto. | Rust |
+| [kcu-window](https://github.com/KCUuLAB/kcu-window) | Abre uma app do teu PC Windows no browser (telemóvel ou outro PC), sem ambiente de trabalho remoto. Inclui o ecrã do Mac. | Rust |
 | [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | O nosso setup completo: máquinas, Proxmox, IA local e as apps do dia a dia, com diagramas. | Proxmox, Docker |
 | [kcu-automaticos](https://github.com/KCUuLAB/kcu-automaticos) | Scripts que mantêm os PCs Windows a tratar de si: limpar RAM, desligar à noite, manutenção, vigia de serviços. | PowerShell, Python |
 | [kcu-ia-local](https://github.com/KCUuLAB/kcu-ia-local) | IA a correr em casa: transcrição compatível com a OpenAI, Qwen em português no Ollama e imagem para vídeo no ComfyUI. | Python |
 | [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automações com aprovação no Discord: a IA prepara correções, webhooks por Cloudflare Worker e workflows n8n. | Python, n8n |
+| [kcu-painel-pcs](https://github.com/KCUuLAB/kcu-painel-pcs) | O estado e o ecrã de cada PC de casa numa página, com botões para ligar e desligar. | Python |
+| [kcu-agentes](https://github.com/KCUuLAB/kcu-agentes) | A equipa de agentes de IA que usamos: papéis, fluxo de coordenação e fichas-modelo. | Hermes Agent |
 
 <h3 align="center">💬 Comunidade</h3>
 
