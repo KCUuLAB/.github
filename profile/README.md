@@ -25,7 +25,7 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
   <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="O Editor do KCU Estúdio, com a linha do tempo e um título de vidro" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="820"></a>
 </p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#gratis"><b>🎁 3 horas grátis (em breve)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Montra no GitHub</a></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Instalador (há um plano Grátis)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Guia no GitHub</a></p>
 
 <p align="center"><sub>O KCU Estúdio tem agora organização própria: <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. Aqui no KCU Lab ficam as ferramentas grátis; os produtos estão na <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
 
