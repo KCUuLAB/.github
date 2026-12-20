@@ -4,3 +4,9 @@
 - **Comentaste no Instagram e não recebeste o link?** Está tudo nessas duas páginas.
 - **Compraste um produto da KCU Services?** O apoio é por suporte@gguerreiro232.com ([termos](https://services.gguerreiro232.com/termos.html) e [reembolsos](https://services.gguerreiro232.com/reembolsos.html)).
 - **Outros assuntos:** kcuulab@proton.me.
+
+## In English
+
+- **Links from the videos:** [lab.gguerreiro232.com](https://lab.gguerreiro232.com/).
+- **Questions about a free tool:** [Discussions](https://github.com/orgs/KCUuLAB/discussions). The tools are shared as they are, without guaranteed support.
+- **A product from KCU Services:** suporte@gguerreiro232.com.
