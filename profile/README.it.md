@@ -97,15 +97,6 @@ con un editor a timeline, sottotitoli animati, titoli 3D e in vetro.
 
 ---
 
-<h3 align="center">📺 Serie del canale</h3>
-
-| Serie | Cosa troverai |
-|---|---|
-| [O MEU HOMELAB](https://www.youtube.com/playlist?list=PLFN4VmeoGrk0) | Il server di casa, passo dopo passo. |
-| [APPS](https://www.youtube.com/playlist?list=PLIVKXaJQcbpk) | App da usare in casa, senza cloud. |
-| [REPOSITÓRIOS GITHUB](https://www.youtube.com/playlist?list=PLfsd2JMz5hQs) | Progetti con codice pubblico che vale la pena conoscere. |
-| [SYSTEM FAILURE](https://www.youtube.com/playlist?list=PLbWGGjV1WeG4) | Cosa è andato storto e cosa ho imparato. |
-
 <p align="center"><sub>I link e il materiale di ogni video sono in <a href="https://github.com/KCUuLAB/kcuulab">kcuulab</a>.</sub></p>
 
 ---

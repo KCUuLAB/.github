@@ -97,15 +97,6 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
 
 ---
 
-<h3 align="center">📺 Séries do canal</h3>
-
-| Série | O que encontras |
-|---|---|
-| [O MEU HOMELAB](https://www.youtube.com/playlist?list=PLFN4VmeoGrk0) | O servidor de casa, passo a passo. |
-| [APPS](https://www.youtube.com/playlist?list=PLIVKXaJQcbpk) | Apps para correr em casa, sem nuvem. |
-| [REPOSITÓRIOS GITHUB](https://www.youtube.com/playlist?list=PLfsd2JMz5hQs) | Projetos de código aberto que vale a pena conhecer. |
-| [SYSTEM FAILURE](https://www.youtube.com/playlist?list=PLbWGGjV1WeG4) | O que correu mal e o que aprendi. |
-
 <p align="center"><sub>Os links e o material de cada vídeo estão no <a href="https://github.com/KCUuLAB/kcuulab">kcuulab</a>.</sub></p>
 
 ---

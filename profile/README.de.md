@@ -97,15 +97,6 @@ mit Zeitleisten-Editor, animierten Untertiteln, 3D- und Glastiteln.
 
 ---
 
-<h3 align="center">📺 Serien des Kanals</h3>
-
-| Serie | Was dich erwartet |
-|---|---|
-| [O MEU HOMELAB](https://www.youtube.com/playlist?list=PLFN4VmeoGrk0) | Der Heimserver, Schritt für Schritt. |
-| [APPS](https://www.youtube.com/playlist?list=PLIVKXaJQcbpk) | Apps für zu Hause, ohne Cloud. |
-| [REPOSITÓRIOS GITHUB](https://www.youtube.com/playlist?list=PLfsd2JMz5hQs) | Projekte mit öffentlichem Code, die man kennen sollte. |
-| [SYSTEM FAILURE](https://www.youtube.com/playlist?list=PLbWGGjV1WeG4) | Was schiefging und was ich daraus gelernt habe. |
-
 <p align="center"><sub>Links und Material zu jedem Video findest du in <a href="https://github.com/KCUuLAB/kcuulab">kcuulab</a>.</sub></p>
 
 ---

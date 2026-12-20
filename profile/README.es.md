@@ -97,15 +97,6 @@ con un editor de línea de tiempo, subtítulos animados, títulos 3D y de crista
 
 ---
 
-<h3 align="center">📺 Series del canal</h3>
-
-| Serie | Qué encontrarás |
-|---|---|
-| [O MEU HOMELAB](https://www.youtube.com/playlist?list=PLFN4VmeoGrk0) | El servidor de casa, paso a paso. |
-| [APPS](https://www.youtube.com/playlist?list=PLIVKXaJQcbpk) | Aplicaciones para usar en casa, sin nube. |
-| [REPOSITÓRIOS GITHUB](https://www.youtube.com/playlist?list=PLfsd2JMz5hQs) | Proyectos con código público que vale la pena conocer. |
-| [SYSTEM FAILURE](https://www.youtube.com/playlist?list=PLbWGGjV1WeG4) | Lo que salió mal y lo que aprendí. |
-
 <p align="center"><sub>Los enlaces y el material de cada vídeo están en <a href="https://github.com/KCUuLAB/kcuulab">kcuulab</a>.</sub></p>
 
 ---
