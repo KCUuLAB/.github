@@ -12,7 +12,7 @@ body:
       options:
         - KCU Estúdio
         - kcu-window
-        - kcu-stack (o nosso setup)
+        - kcu-stack (guia do homelab)
         - kcu-automaticos
         - kcu-ia-local
         - kcu-automacoes

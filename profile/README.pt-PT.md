@@ -6,7 +6,7 @@
 
 **Homelab, IA local e programar com IA, em português.**
 
-[English](https://github.com/KCUuLAB/.github/blob/main/profile/README.md) · **Português (Portugal)**
+[English](https://github.com/KCUuLAB/.github/blob/main/profile/README.md) · **Português (Portugal)** · [Português (Brasil)](https://github.com/KCUuLAB/.github/blob/main/profile/README.pt-BR.md) · [Español](https://github.com/KCUuLAB/.github/blob/main/profile/README.es.md) · [Français](https://github.com/KCUuLAB/.github/blob/main/profile/README.fr.md) · [Deutsch](https://github.com/KCUuLAB/.github/blob/main/profile/README.de.md) · [Italiano](https://github.com/KCUuLAB/.github/blob/main/profile/README.it.md)
 
 [▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
 
@@ -44,7 +44,7 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
     </td>
     <td width="50%" valign="top">
       <h4>🏠 <a href="https://github.com/KCUuLAB/kcu-stack">kcu-stack</a></h4>
-      O nosso setup completo: máquinas, Proxmox, IA local, n8n e as apps do dia a dia, com diagramas e as definições que funcionam.<br/><br/>
+      Um guia para montares o teu homelab: que máquinas escolher, Proxmox, IA local, n8n e modelos prontos a adaptar.<br/><br/>
       <sub>Proxmox · Docker · n8n</sub>
     </td>
   </tr>
@@ -57,7 +57,7 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
 | Ferramenta | O que faz | Feita com |
 |---|---|---|
 | [kcu-window](https://github.com/KCUuLAB/kcu-window) | Abre uma app do teu PC Windows no browser (telemóvel ou outro PC), sem ambiente de trabalho remoto. Inclui o ecrã do Mac. | Rust |
-| [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | O nosso setup completo: máquinas, Proxmox, IA local e as apps do dia a dia, com diagramas. | Proxmox, Docker |
+| [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | Guia para montares o teu homelab com IA local: máquinas, Proxmox, modelos e configurações prontas. | Proxmox, Docker |
 | [kcu-automaticos](https://github.com/KCUuLAB/kcu-automaticos) | Scripts que mantêm os PCs Windows a tratar de si: limpar RAM, desligar à noite, manutenção, vigia de serviços. | PowerShell, Python |
 | [kcu-ia-local](https://github.com/KCUuLAB/kcu-ia-local) | IA a correr em casa: transcrição compatível com a OpenAI, Qwen em português no Ollama e imagem para vídeo no ComfyUI. | Python |
 | [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automações com aprovação no Discord: a IA prepara correções, webhooks por Cloudflare Worker e workflows n8n. | Python, n8n |

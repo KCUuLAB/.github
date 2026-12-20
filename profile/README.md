@@ -6,7 +6,7 @@
 
 **Homelab, local AI and coding with AI, in Portuguese.**
 
-**English** · [Português (Portugal)](https://github.com/KCUuLAB/.github/blob/main/profile/README.pt-PT.md)
+**English** · [Português (Portugal)](https://github.com/KCUuLAB/.github/blob/main/profile/README.pt-PT.md) · [Português (Brasil)](https://github.com/KCUuLAB/.github/blob/main/profile/README.pt-BR.md) · [Español](https://github.com/KCUuLAB/.github/blob/main/profile/README.es.md) · [Français](https://github.com/KCUuLAB/.github/blob/main/profile/README.fr.md) · [Deutsch](https://github.com/KCUuLAB/.github/blob/main/profile/README.de.md) · [Italiano](https://github.com/KCUuLAB/.github/blob/main/profile/README.it.md)
 
 [▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideas](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
 
@@ -44,7 +44,7 @@ with a timeline editor, animated captions, 3D and glass titles.
     </td>
     <td width="50%" valign="top">
       <h4>🏠 <a href="https://github.com/KCUuLAB/kcu-stack">kcu-stack</a></h4>
-      Our complete setup: machines, Proxmox, local AI, n8n and the everyday apps, with diagrams and the settings that work.<br/><br/>
+      A guide to building your own homelab: which machines to choose, Proxmox, local AI, n8n and templates ready to adapt.<br/><br/>
       <sub>Proxmox · Docker · n8n</sub>
     </td>
   </tr>
@@ -57,7 +57,7 @@ with a timeline editor, animated captions, 3D and glass titles.
 | Tool | What it does | Built with |
 |---|---|---|
 | [kcu-window](https://github.com/KCUuLAB/kcu-window) | Open an app from your Windows PC in the browser (phone or another PC), without a remote desktop. Includes the Mac screen. | Rust |
-| [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | Our complete setup: machines, Proxmox, local AI and the everyday apps, with diagrams. | Proxmox, Docker |
+| [kcu-stack](https://github.com/KCUuLAB/kcu-stack) | Guide to building your own homelab with local AI: machines, Proxmox, models and ready-made configurations. | Proxmox, Docker |
 | [kcu-automaticos](https://github.com/KCUuLAB/kcu-automaticos) | Scripts that keep Windows PCs looking after themselves: clearing RAM, night shutdown, maintenance, service watchdog. | PowerShell, Python |
 | [kcu-ia-local](https://github.com/KCUuLAB/kcu-ia-local) | AI running at home: OpenAI-compatible transcription, Qwen in Portuguese on Ollama and image to video in ComfyUI. | Python |
 | [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automations with approval on Discord: the AI prepares fixes, webhooks through a Cloudflare Worker and n8n workflows. | Python, n8n |
