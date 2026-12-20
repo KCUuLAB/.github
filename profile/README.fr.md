@@ -16,23 +16,6 @@
 
 ---
 
-<h3 align="center">🎬 KCU Estúdio</h3>
-
-<p align="center">
-Le studio vidéo IA qui tourne sur ton PC et que nous construisons dans les vidéos : de l'idée à la vidéo terminée,<br/>
-avec un éditeur à timeline, des sous-titres animés, des titres 3D et en verre.
-</p>
-
-<p align="center">
-  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="L'Éditeur de KCU Estúdio, avec la timeline et un titre en verre" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="820"></a>
-</p>
-
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Page de KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Voir les offres</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Installateur (il y a une offre gratuite)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Guide sur GitHub</a></p>
-
-<p align="center"><sub>KCU Estúdio a maintenant sa propre organisation : <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. Ici, chez KCU Lab, on garde les outils gratuits ; les produits sont chez <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
-
----
-
 <h3 align="center">⭐ Outils à la une</h3>
 
 <table>
@@ -40,7 +23,7 @@ avec un éditeur à timeline, des sous-titres animés, des titres 3D et en verre
     <td width="50%" valign="top">
       <h4>🪟 <a href="https://github.com/KCUuLAB/kcu-window">kcu-window</a></h4>
       Ouvre une application de ton PC Windows dans le navigateur, sur le téléphone ou sur un autre PC, sans bureau à distance. Donne aussi l'écran entier, avec le son.<br/><br/>
-      <sub>Rust · <a href="https://github.com/KCUuLAB/kcu-window/releases/latest">télécharger le .exe</a></sub>
+      <sub>Rust · <a href="https://github.com/KCUuLAB/kcu-window/releases/latest">télécharger (.zip)</a></sub>
     </td>
     <td width="50%" valign="top">
       <h4>🏠 <a href="https://github.com/KCUuLAB/kcu-stack">kcu-stack</a></h4>
@@ -63,6 +46,25 @@ avec un éditeur à timeline, des sous-titres animés, des titres 3D et en verre
 | [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Des automatisations validées sur Discord : l'IA prépare les corrections, webhooks via un Cloudflare Worker et flux n8n. | Python, n8n |
 | [kcu-painel-pcs](https://github.com/KCUuLAB/kcu-painel-pcs) | L'état et l'écran de chaque PC de la maison sur une page, avec des boutons pour les allumer et les éteindre. | Python |
 | [kcu-agentes](https://github.com/KCUuLAB/kcu-agentes) | L'équipe d'agents IA que nous utilisons : rôles, coordination et modèles de profil. | Hermes Agent |
+
+---
+
+<h3 align="center">🎬 KCU Estúdio</h3>
+
+<p align="center">
+Le studio vidéo IA qui tourne sur ton PC et que nous construisons dans les vidéos : de l'idée à la vidéo terminée,<br/>
+avec un éditeur à timeline, des sous-titres animés, des titres 3D et en verre.
+</p>
+
+<p align="center">
+  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="L'Éditeur de KCU Estúdio, avec la timeline et un titre en verre" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="820"></a>
+</p>
+
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Page de KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Voir les offres</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Installateur (il y a une offre gratuite)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Guide sur GitHub</a></p>
+
+<p align="center"><sub>KCU Estúdio a maintenant sa propre organisation : <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. Ici, chez KCU Lab, on garde les outils gratuits ; les produits sont chez <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+
+---
 
 <h3 align="center">💬 Communauté</h3>
 

@@ -16,23 +16,6 @@
 
 ---
 
-<h3 align="center">🎬 KCU Estúdio</h3>
-
-<p align="center">
-El estudio de vídeo con IA que funciona en tu PC y que construimos en los vídeos: de la idea al vídeo terminado,<br/>
-con un editor de línea de tiempo, subtítulos animados, títulos 3D y de cristal.
-</p>
-
-<p align="center">
-  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="El Editor de KCU Estúdio, con la línea de tiempo y un título de cristal" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="820"></a>
-</p>
-
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página de KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver los planes</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Instalador (hay un plan gratuito)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Guía en GitHub</a></p>
-
-<p align="center"><sub>KCU Estúdio tiene ahora su propia organización: <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. Aquí en KCU Lab están las herramientas gratuitas; los productos están en <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
-
----
-
 <h3 align="center">⭐ Herramientas destacadas</h3>
 
 <table>
@@ -40,7 +23,7 @@ con un editor de línea de tiempo, subtítulos animados, títulos 3D y de crista
     <td width="50%" valign="top">
       <h4>🪟 <a href="https://github.com/KCUuLAB/kcu-window">kcu-window</a></h4>
       Abre una aplicación de tu PC con Windows en el navegador, en el móvil o en otro PC, sin escritorio remoto. También da la pantalla completa, con sonido.<br/><br/>
-      <sub>Rust · <a href="https://github.com/KCUuLAB/kcu-window/releases/latest">descargar el .exe</a></sub>
+      <sub>Rust · <a href="https://github.com/KCUuLAB/kcu-window/releases/latest">descargar (.zip)</a></sub>
     </td>
     <td width="50%" valign="top">
       <h4>🏠 <a href="https://github.com/KCUuLAB/kcu-stack">kcu-stack</a></h4>
@@ -63,6 +46,25 @@ con un editor de línea de tiempo, subtítulos animados, títulos 3D y de crista
 | [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automatizaciones con aprobación en Discord: la IA prepara correcciones, webhooks con un Cloudflare Worker y flujos de n8n. | Python, n8n |
 | [kcu-painel-pcs](https://github.com/KCUuLAB/kcu-painel-pcs) | El estado y la pantalla de cada PC de casa en una página, con botones para encenderlos y apagarlos. | Python |
 | [kcu-agentes](https://github.com/KCUuLAB/kcu-agentes) | El equipo de agentes de IA que usamos: papeles, flujo de coordinación y plantillas. | Hermes Agent |
+
+---
+
+<h3 align="center">🎬 KCU Estúdio</h3>
+
+<p align="center">
+El estudio de vídeo con IA que funciona en tu PC y que construimos en los vídeos: de la idea al vídeo terminado,<br/>
+con un editor de línea de tiempo, subtítulos animados, títulos 3D y de cristal.
+</p>
+
+<p align="center">
+  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="El Editor de KCU Estúdio, con la línea de tiempo y un título de cristal" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="820"></a>
+</p>
+
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página de KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver los planes</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Instalador (hay un plan gratuito)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Guía en GitHub</a></p>
+
+<p align="center"><sub>KCU Estúdio tiene ahora su propia organización: <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. Aquí en KCU Lab están las herramientas gratuitas; los productos están en <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+
+---
 
 <h3 align="center">💬 Comunidad</h3>
 

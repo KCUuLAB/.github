@@ -16,23 +16,6 @@
 
 ---
 
-<h3 align="center">🎬 KCU Estúdio</h3>
-
-<p align="center">
-Das KI-Videostudio, das auf deinem PC läuft und das wir in den Videos bauen: von der Idee zum fertigen Video,<br/>
-mit Zeitleisten-Editor, animierten Untertiteln, 3D- und Glastiteln.
-</p>
-
-<p align="center">
-  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="Der Editor von KCU Estúdio mit Zeitleiste und Glastitel" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="820"></a>
-</p>
-
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Seite von KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Tarife ansehen</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Installationsprogramm (mit kostenlosem Tarif)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Anleitung auf GitHub</a></p>
-
-<p align="center"><sub>KCU Estúdio hat jetzt eine eigene Organisation: <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. Hier bei KCU Lab bleiben die kostenlosen Werkzeuge; die Produkte gibt es bei <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
-
----
-
 <h3 align="center">⭐ Ausgewählte Werkzeuge</h3>
 
 <table>
@@ -40,7 +23,7 @@ mit Zeitleisten-Editor, animierten Untertiteln, 3D- und Glastiteln.
     <td width="50%" valign="top">
       <h4>🪟 <a href="https://github.com/KCUuLAB/kcu-window">kcu-window</a></h4>
       Öffne eine App deines Windows-PCs im Browser, auf dem Handy oder einem anderen PC, ohne Remotedesktop. Auch der ganze Bildschirm mit Ton ist möglich.<br/><br/>
-      <sub>Rust · <a href="https://github.com/KCUuLAB/kcu-window/releases/latest">.exe herunterladen</a></sub>
+      <sub>Rust · <a href="https://github.com/KCUuLAB/kcu-window/releases/latest">herunterladen (.zip)</a></sub>
     </td>
     <td width="50%" valign="top">
       <h4>🏠 <a href="https://github.com/KCUuLAB/kcu-stack">kcu-stack</a></h4>
@@ -63,6 +46,25 @@ mit Zeitleisten-Editor, animierten Untertiteln, 3D- und Glastiteln.
 | [kcu-automacoes](https://github.com/KCUuLAB/kcu-automacoes) | Automatisierungen mit Freigabe auf Discord: Die KI bereitet Korrekturen vor, Webhooks über einen Cloudflare Worker und n8n-Workflows. | Python, n8n |
 | [kcu-painel-pcs](https://github.com/KCUuLAB/kcu-painel-pcs) | Status und Bildschirm jedes PCs zu Hause auf einer Seite, mit Tasten zum Ein- und Ausschalten. | Python |
 | [kcu-agentes](https://github.com/KCUuLAB/kcu-agentes) | Das Team aus KI-Agenten, das wir einsetzen: Rollen, Koordination und Profilvorlagen. | Hermes Agent |
+
+---
+
+<h3 align="center">🎬 KCU Estúdio</h3>
+
+<p align="center">
+Das KI-Videostudio, das auf deinem PC läuft und das wir in den Videos bauen: von der Idee zum fertigen Video,<br/>
+mit Zeitleisten-Editor, animierten Untertiteln, 3D- und Glastiteln.
+</p>
+
+<p align="center">
+  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="Der Editor von KCU Estúdio mit Zeitleiste und Glastitel" src="https://raw.githubusercontent.com/KCU-Estudio/kcu-studio/main/img/editor.webp" width="820"></a>
+</p>
+
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Seite von KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Tarife ansehen</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Installationsprogramm (mit kostenlosem Tarif)</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio">Anleitung auf GitHub</a></p>
+
+<p align="center"><sub>KCU Estúdio hat jetzt eine eigene Organisation: <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. Hier bei KCU Lab bleiben die kostenlosen Werkzeuge; die Produkte gibt es bei <a href="https://github.com/KCUServices">KCU Services</a>.</sub></p>
+
+---
 
 <h3 align="center">💬 Community</h3>
 
